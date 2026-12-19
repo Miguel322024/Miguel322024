@@ -1,58 +1,42 @@
-## 👋 Hi, I’m @Miguel322024
+# Olá, eu sou o Miguel 👋
 
-🔹 **Process Analyst** & **RPA Developer**, especializado em Automação Inteligente com sólida experiência em:
+**Desenvolvedor de Automação (RPA) Sênior** · ~6 anos entregando automações corporativas em produção
 
-- **UiPath**, **Power Automate (Cloud/Desktop)**, **Automation Anywhere 360 (AA360)**
-- **Power Apps**, **Power Pages** e soluções **Low-Code**
-- Integrações com **APIs REST/SOAP**, **SQL Server**, **Oracle Cloud**, **SAP**
-- Ambientes em nuvem: **Azure**, **AWS**
-- Foco em **Governança**, **GDPR/DPI Compliance** e **Transformação Digital**
+Python · Power Automate (Desktop e Cloud) · Automation Anywhere A360 · UiPath · APIs REST/SOAP · Oracle · SQL
 
-## 🔧 Principais Experiências
+## O que eu faço
 
-✔️ Desenvolvimento e monitoramento de robôs RPA com foco em **eficiência operacional**, utilizando **UiPath**, **Power Automate** e **AA360**, garantindo **alta performance** e **redução de falhas manuais**.
+- Desenvolvo e mantenho robôs RPA em produção para RH e Relações Trabalhistas: Rescisão, Admissão, Férias, Folha, conciliação bancária e portais de benefícios.
+- Integro sistemas por API: Senior HCM (REST e SOAP), Microsoft Graph, SharePoint, Teams, ERP e Oracle.
+- Mapeio processos (AS-IS/TO-BE, BPMN, Bizagi) e documento em PDD antes de automatizar.
+- Construo apps low-code com Power Apps e fluxos em Power Automate Cloud.
+- Monitoro os robôs com logs em Oracle e painel em Qlik.
 
-✔️ Criação de **14 robôs em UiPath** e automações em **Power Automate** para áreas como **RH, Financeiro, Compras e Compliance**. Resultados:  
-→ **Redução de custos operacionais de até 30%**  
-→ **Aumento de produtividade em até 40%**
+## Resultados (2026)
 
-✔️ Criação de aplicativos empresariais com **Power Apps** e **Power Pages**, integrados ao **Microsoft Dataverse**, melhorando o fluxo de aprovações e validações de dados internos.
+- Robôs RPA em produção na área de Relações Trabalhistas
+- ~557 h/mês liberadas para o time (estimativa com base nos tempos manuais da área)
+- ~98% de redução média no tempo dos processos automatizados
+- Um dos robôs roda em contêiner na AWS (ECS) com Playwright
 
-✔️ Mapeamento de processos com **BPMN** e **Bizagi**, elaboração de **PDDs e fluxogramas** que facilitaram a implementação de RPA escalável e aderente às melhores práticas.
+## Stack
 
-✔️ Implantação de **governança global**, com foco em **GDPR/DPI** e **RBAC (controle de acesso)**, assegurando **conformidade e segurança** nos ambientes Power Platform.
+| Área | Ferramentas |
+|---|---|
+| RPA | Python (Playwright, Selenium, requests), Power Automate Desktop/Cloud, Automation Anywhere A360, UiPath |
+| Low-code | Power Apps, Power Pages |
+| Integração e dados | APIs REST/SOAP, Oracle, SQL Server, Qlik |
+| Cloud e infra | AWS (ECS), Azure, Git/GitHub, VMs Windows agendadas |
+| Processos | BPMN, Bizagi, PDD, Lean Six Sigma |
 
-## 📜 Certificações e Qualificações
+## Formação e certificados
 
-- ✅ UiPath Advanced Developer  
-- ✅ Automation Anywhere 360 Certified  
-- ✅ Microsoft Power Automate Desktop RPA  
-- ✅ Power Apps & Power Pages  
-- ✅ Lean Six Sigma (Yellow e White Belt)  
-- ✅ SQL Server, ReFramework UiPath, BPMN e Bizagi  
+- Lean Six Sigma
+- Power Automate Desktop RPA e SQL com UiPath (Udemy)
+- UiPath Academy: Automation Developer Associate Training
 
-## 🛠️ Habilidades Técnicas
+## Portfólio
 
-**RPA Tools**:  
-✔️ UiPath, Power Automate (Cloud/Desktop), Automation Anywhere 360  
+➡️ [miguel-portfolio-](https://github.com/Miguel322024/miguel-portfolio-)
 
-**Low-Code Apps**:  
-✔️ Power Apps, Power Pages  
-
-**Modelagem de Processos**:  
-✔️ BPMN, Bizagi  
-
-**Integrações e Dados**:  
-✔️ APIs REST/SOAP, SQL Server, Oracle Cloud, SAP (aprendizado em andamento)  
-
-**Cloud & DevOps**:  
-✔️ Azure Automation, CI/CD para RPA  
-
-**Governança e Segurança**:  
-✔️ GDPR, Data Privacy & Integrity (DPI), RBAC  
-
-## 📫 Contato
-- 📧 miguelmarcelino1111@gmail.com  
-- 😄 Pronouns: He/Him  
-
-
+📫 [LinkedIn](https://www.linkedin.com/in/miguel-silva-ba8b10195) · miguelmarcelino1111@gmail.com
